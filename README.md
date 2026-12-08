@@ -22,9 +22,9 @@ I'm a Computer Science undergraduate at IIIT Kottayam and a Software Engineer at
 const anita = {
   role:      "Software Engineer @ theMonks.tech",
   education: "B.Tech CSE, IIIT Kottayam '28 (CGPA 9.17)",
-  building:  ["NeuroBridge", "Agentic data-science tooling"],
-  research:  ["Code-mixed NLP", "Prompt-injection detection", "Quantum optimization"],
-  leading:   ["Web Development @ BetaLabs", "Design @ Trendles"],
+  building:  ["NeuroBridge", "Agentic data-science tools"],
+  research:  ["Code-mixed NLP", "LLM security", "Quantum"],
+  leading:   ["Web Dev @ BetaLabs", "Design @ Trendles"],
   offline:   ["Reading", "Crochet"],
 };
 ```
@@ -159,10 +159,6 @@ const anita = {
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AnitaGeorge404&theme=dark&hide_border=true&background=0D1117&ring=1F6FEB&fire=1F6FEB&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&sideNums=E6EDF3&currStreakNum=E6EDF3" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/1f6feb/AnitaGeorge404" alt="Contribution chart" width="100%" />
 </p>
 
 <p align="center"><sub>Open to software engineering and research internships.</sub></p>
